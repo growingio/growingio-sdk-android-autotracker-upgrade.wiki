@@ -8,7 +8,7 @@
 
 ## 集成步骤
 
-1.参考 [无埋点 SDK集成文档](https://growingio.github.io/growingio-sdk-docs/docs/android/base#%E9%9B%86%E6%88%90%E6%97%A0%E5%9F%8B%E7%82%B9sdk)添加依赖。
+1. 参考 [无埋点 SDK集成文档](https://growingio.github.io/growingio-sdk-docs/docs/android/base#%E9%9B%86%E6%88%90%E6%97%A0%E5%9F%8B%E7%82%B9sdk)添加依赖。
 
 2. 在 module 级别的 build.gradle 文件中添加com.growingio.android.autotracker插件、autotracker依赖。
 
