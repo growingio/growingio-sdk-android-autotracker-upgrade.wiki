@@ -1,6 +1,6 @@
 # Autotracker-upgrade-2to3-cdp 使用指南
 
-如果您属于一下情形，可以使用此upgrade指南：
+如果您属于以下情形，可以使用此指南：
 
 1. 已集成`CDP 2.x 埋点SDK`
 2. 想从 `埋点SDK` 迁移至 `无埋点SDK`
