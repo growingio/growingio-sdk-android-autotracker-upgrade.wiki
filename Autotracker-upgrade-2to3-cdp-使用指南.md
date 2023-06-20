@@ -17,7 +17,7 @@
 implementation 'com.growingio.android.sdk.upgrade:autotracker-upgrade-2to3-cdp:1.1.0'
 ```
 
-3. 参考 [无埋点 SDK集成文档](https://growingio.github.io/growingio-sdk-docs/docs/android/base#%E9%9B%86%E6%88%90%E6%97%A0%E5%9F%8B%E7%82%B9sdk) 进行后续集成，并在SDK初始化之前，添加如下代码
+3. 参考 [无埋点 SDK集成文档](https://growingio.github.io/growingio-sdk-docs/docs/android/base#%E9%9B%86%E6%88%90%E6%97%A0%E5%9F%8B%E7%82%B9sdk) 进行后续集成，并在SDK初始化之前，添加upgrade初始化代码
 ```java
 public class MyApplication extends Application {
     @Override
